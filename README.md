@@ -4,7 +4,11 @@
 
 <p align="center">
   <a href="https://github.com/MD-Suhad">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=1F3A3D&center=true&vCenter=true&width=680&lines=Building+Java+%2F+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Building+Java+%2F+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=720&lines=Building+Java+%2F+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=720&lines=Building+Java+%2F+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama" alt="Typing SVG" />
+    </picture>
   </a>
 </p>
 

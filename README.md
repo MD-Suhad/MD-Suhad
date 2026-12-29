@@ -1,16 +1,22 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=Shohaib%20Suhad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Rust%20%26%20Local%20AI&descAlignY=60&descSize=16" alt="Shohaib Suhad Banner" />
+</p>
 
-[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=Shohaib%20Suhad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Rust%20%26%20Local%20AI&descAlignY=60&descSize=16]
+<p align="center">
+  <a href="https://github.com/MD-Suhad">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Java+%26+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama" alt="Typing SVG" />
+  </a>
+</p>
 
-[[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Java+%26+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama]](https://github.com/MD-Suhad)
-
-<br/>
-
-[[https://img.shields.io/badge/LinkedIn-shohaibsuhad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/shohaibsuhad)
-[[https://img.shields.io/badge/Email-shohaibsuhadcse%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:shohaibsuhadcse@gmail.com)
-[[https://img.shields.io/badge/Dhaka%2C%20Bangladesh-UTC%2B6-1E293B?style=for-the-badge]](#)
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/shohaibsuhad">
+    <img src="https://img.shields.io/badge/LinkedIn-shohaibsuhad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shohaibsuhadcse@gmail.com">
+    <img src="https://img.shields.io/badge/Email-shohaibsuhadcse%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Dhaka%2C%20Bangladesh-UTC%2B6-1E293B?style=for-the-badge" alt="Dhaka, Bangladesh" />
+</p>
 
 ---
 
@@ -48,13 +54,13 @@
 
 ### Core Stack
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,rust,python,js,mysql,linux,git,react,tailwind&perline=10" alt="Tech Stack" />
+</p>
 
-[[https://skillicons.dev/icons?i=java,spring,rust,python,js,mysql,linux,git,react,tailwind&perline=10]](https://github.com/MD-Suhad)
-
-*Also working with: **Oracle Database** · **Ollama (`Qwen2.5-Coder`, `nomic-embed-text`)** · **RAG & Vector Embeddings** · **Reverse Proxy & CI/CD***
-
-</div>
+<p align="center">
+  <em>Also working with: <strong>Oracle Database</strong> · <strong>Ollama (Qwen2.5-Coder, nomic-embed-text)</strong> · <strong>RAG &amp; Vector Embeddings</strong> · <strong>Reverse Proxy &amp; CI/CD</strong></em>
+</p>
 
 ---
 
@@ -63,8 +69,6 @@
 - **Problem Solving**: LeetCode **50-Day** & **100-Day** consistency badges · **B.Sc. in CSE**, Daffodil International University.
 - **Reach me**: [shohaibsuhadcse@gmail.com](mailto:shohaibsuhadcse@gmail.com) · [linkedin.com/in/shohaibsuhad](https://linkedin.com/in/shohaibsuhad)
 
-<div align="center">
-
-[https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=90&section=footer]
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=90&section=footer" alt="Footer" />
+</p>

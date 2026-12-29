@@ -24,39 +24,39 @@
 
 ---
 
-### Current Work & Impact
+### 💼 Current Work & Impact
 
-- **Software Engineer at Daffodil Software Limited (DSL)** — building and operating **Java / Spring Boot** microservices and enterprise systems (IUMS) serving **10,000+ active users**.
-- Architected a standalone **Spring Boot leave management microservice** automating **5,000+ monthly requests** at **99.9% accuracy**, alongside automated payroll, timetable, and grading pipelines.
-- Previously developed and optimized **Java & Oracle Database** ERP modules at **RightClick Solutions Limited**.
-- Building **offline-first AI developer tools** in **Rust** powered by local LLMs (**Ollama / Qwen2.5-Coder**) and incremental RAG.
+- 🏢 **Software Engineer at Daffodil Software Limited (DSL)** — building and operating **Java / Spring Boot** microservices and enterprise systems (IUMS) serving **10,000+ active users**.
+- ⚡ Architected a standalone **Spring Boot leave management microservice** automating **5,000+ monthly requests** at **99.9% accuracy**, alongside automated payroll, timetable, and grading pipelines.
+- 🗄️ Previously developed and optimized **Java & Oracle Database** ERP modules at **RightClick Solutions Limited**.
+- 🤖 Building **offline-first AI developer tools** in **Rust** powered by local LLMs (**Ollama / Qwen2.5-Coder**) and incremental RAG.
 
 ---
 
-### Featured Projects
+### 🛠️ Featured Projects
 
 <details open>
-<summary><b><code>repo-ai</code> — Offline-First Multi-Repo AI Coding Engine (Rust + Ollama)</b></summary>
+<summary><b>🦀 <code>repo-ai</code> — Offline-First Multi-Repo AI Coding Engine (Rust + Ollama)</b></summary>
 <br/>
 
-- Private local AI coding assistant integrated with **Ollama (`Qwen2.5-Coder 14B/7B`)** using GPU-accelerated inference across multiple repositories.
-- **Incremental RAG Pipeline**: Hash-based re-indexing with `nomic-embed-text`, line-boundary chunking, cosine similarity retrieval, and `CONVENTIONS.md` rule injection within a **16K token budget**.
-- **Deterministic Edit Guardrails**: Path allow-listing, unified diff previews, automatic `.bak` snapshots, `SEARCH/REPLACE` patching, and a self-healing build/test retry loop.
+- 🧠 Private local AI coding assistant integrated with **Ollama (`Qwen2.5-Coder 14B/7B`)** using GPU-accelerated inference across multiple repositories.
+- 🔍 **Incremental RAG Pipeline**: Hash-based re-indexing with `nomic-embed-text`, line-boundary chunking, cosine similarity retrieval, and `CONVENTIONS.md` rule injection within a **16K token budget**.
+- 🛡️ **Deterministic Edit Guardrails**: Path allow-listing, unified diff previews, automatic `.bak` snapshots, `SEARCH/REPLACE` patching, and a self-healing build/test retry loop.
 
 </details>
 
 <details>
-<summary><b>Outcome-Based Education (OBE) Data Lookup & Automation System (Java + Spring Boot)</b></summary>
+<summary><b>🎓 Outcome-Based Education (OBE) Data Lookup & Automation System (Java + Spring Boot)</b></summary>
 <br/>
 
-- Real-world academic data lookup platform built with **Java, Spring Boot, and SQL** aligned with Outcome-Based Education standards.
-- Integrates automated web scraping to streamline structured academic data collection.
+- 📊 Real-world academic data lookup platform built with **Java, Spring Boot, and SQL** aligned with Outcome-Based Education standards.
+- 🔄 Integrates automated web scraping to streamline structured academic data collection.
 
 </details>
 
 ---
 
-### Core Stack
+### ⚙️ Core Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,rust,python,js,mysql,linux,git,react,tailwind&perline=10" alt="Tech Stack" />
@@ -68,10 +68,10 @@
 
 ---
 
-### Background & Connect
+### 🎓 Background & Connect
 
-- **Problem Solving**: LeetCode **50-Day** & **100-Day** consistency badges · **B.Sc. in CSE**, Daffodil International University.
-- **Reach me**: [shohaibsuhadcse@gmail.com](mailto:shohaibsuhadcse@gmail.com) · [linkedin.com/in/shohaibsuhad](https://linkedin.com/in/shohaibsuhad)
+- 🏆 **Problem Solving**: LeetCode **50-Day** & **100-Day** consistency badges · **B.Sc. in CSE**, Daffodil International University.
+- 📬 **Reach me**: [shohaibsuhadcse@gmail.com](mailto:shohaibsuhadcse@gmail.com) · [linkedin.com/in/shohaibsuhad](https://linkedin.com/in/shohaibsuhad)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A3D,100:1E293B&height=90&section=footer" alt="Footer" />

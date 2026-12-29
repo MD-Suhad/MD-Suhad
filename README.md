@@ -1,31 +1,70 @@
-<p align="left"> <img src="https://media1.giphy.com/media/bGgsc5mWoryfgKBx1u/200w.gif?cid=6c09b952qhr1o0gmxy3ryistsl0ld1z2orutawm6wdhgk11l&ep=v1_gifs_search&rid=200w.gif&ct=g" alt="md-suhad" /> </p>
-<h2 align="left"> Hi, I'm Shohaib</h2>
-<h4 align="left">I am a Software Engineer. I really enjoy learning languages and frameworks like React And Vue js as well as Work in Node Js.</h4>
+<div align="center">
 
-- 🌱 I’m currently learning **[Java,Spring Boot] [Global distribution Architecture]**
+[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=Shohaib%20Suhad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Rust%20%26%20Local%20AI&descAlignY=60&descSize=16]
 
-- 🔭 I’m currently working on [some of my side Project](:P)
+[[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Java+%26+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama]](https://github.com/MD-Suhad)
 
-- 👯 I’m looking to collaborate on **anything free and open source**
-
-- 💬 Ask me about **Software Architecture,Java,Spring Boot,MySQL**
-
-- 📫 How to reach me **suhadcse@gmail.com**
-
-- ⚡ Fun fact **I spend almost 2 hours surfing & learning new things in internet everyday. I love to keep myself updated!!**
-
-<h4 align="left">Me on Internet</h4>
-<p align="left">
-<a href="https://linkedin.com/in/shohaibsuhad/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/shohaibsuhad/" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/reverse_infinity" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="reverse_infinity" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/u/Shohaib_Suhad/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="reverse_infinity" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/" height="30" width="40" /></a>
-</p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=MD-Suhad&show_icons=true&theme=transparent" /></p>
 <br/>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=md-suhad&show_icons=true&locale=en&layout=compact" alt="md-suhad" /></p>
-<!-- <p>
-  ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MD-Suhad&show_icons=true&theme=transparent)
-</p> -->
 
+[[https://img.shields.io/badge/LinkedIn-shohaibsuhad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/shohaibsuhad)
+[[https://img.shields.io/badge/Email-shohaibsuhadcse%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:shohaibsuhadcse@gmail.com)
+[[https://img.shields.io/badge/Dhaka%2C%20Bangladesh-UTC%2B6-1E293B?style=for-the-badge]](#)
+
+</div>
+
+---
+
+### Current Work & Impact
+
+- **Software Engineer at Daffodil Software Limited (DSL)** — building and operating **Java / Spring Boot** microservices and enterprise systems (IUMS) serving **10,000+ active users**.
+- Architected a standalone **Spring Boot leave management microservice** automating **5,000+ monthly requests** at **99.9% accuracy**, alongside automated payroll, timetable, and grading pipelines.
+- Previously developed and optimized **Java & Oracle Database** ERP modules at **RightClick Solutions Limited**.
+- Building **offline-first AI developer tools** in **Rust** powered by local LLMs (**Ollama / Qwen2.5-Coder**) and incremental RAG.
+
+---
+
+### Featured Projects
+
+<details open>
+<summary><b><code>repo-ai</code> — Offline-First Multi-Repo AI Coding Engine (Rust + Ollama)</b></summary>
+<br/>
+
+- Private local AI coding assistant integrated with **Ollama (`Qwen2.5-Coder 14B/7B`)** using GPU-accelerated inference across multiple repositories.
+- **Incremental RAG Pipeline**: Hash-based re-indexing with `nomic-embed-text`, line-boundary chunking, cosine similarity retrieval, and `CONVENTIONS.md` rule injection within a **16K token budget**.
+- **Deterministic Edit Guardrails**: Path allow-listing, unified diff previews, automatic `.bak` snapshots, `SEARCH/REPLACE` patching, and a self-healing build/test retry loop.
+
+</details>
+
+<details>
+<summary><b>Outcome-Based Education (OBE) Data Lookup & Automation System (Java + Spring Boot)</b></summary>
+<br/>
+
+- Real-world academic data lookup platform built with **Java, Spring Boot, and SQL** aligned with Outcome-Based Education standards.
+- Integrates automated web scraping to streamline structured academic data collection.
+
+</details>
+
+---
+
+### Core Stack
+
+<div align="center">
+
+[[https://skillicons.dev/icons?i=java,spring,rust,python,js,mysql,linux,git,react,tailwind&perline=10]](https://github.com/MD-Suhad)
+
+*Also working with: **Oracle Database** · **Ollama (`Qwen2.5-Coder`, `nomic-embed-text`)** · **RAG & Vector Embeddings** · **Reverse Proxy & CI/CD***
+
+</div>
+
+---
+
+### Background & Connect
+
+- **Problem Solving**: LeetCode **50-Day** & **100-Day** consistency badges · **B.Sc. in CSE**, Daffodil International University.
+- **Reach me**: [shohaibsuhadcse@gmail.com](mailto:shohaibsuhadcse@gmail.com) · [linkedin.com/in/shohaibsuhad](https://linkedin.com/in/shohaibsuhad)
+
+<div align="center">
+
+[https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=90&section=footer]
+
+</div>

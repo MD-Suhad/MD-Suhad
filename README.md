@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=Shohaib%20Suhad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20-%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Rust%20%2B%20Local%20AI&descAlignY=60&descSize=16" alt="Shohaib Suhad Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,100:1F3A3D&height=180&section=header&text=Shohaib%20Suhad&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20-%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Rust%20%2B%20Local%20AI&descAlignY=60&descSize=16" alt="Shohaib Suhad Banner" />
 </p>
 
 <p align="center">
   <a href="https://github.com/MD-Suhad">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Java+%2F+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=1F3A3D&center=true&vCenter=true&width=680&lines=Building+Java+%2F+Spring+Boot+microservices+for+10%2C000%2B+users;Automating+5%2C000%2B+monthly+workflows+at+99.9%25+accuracy;Crafting+offline-first+AI+coding+engines+in+Rust+%2B+Ollama" alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
   <a href="mailto:shohaibsuhadcse@gmail.com">
     <img src="https://img.shields.io/badge/Email-shohaibsuhadcse%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Dhaka%2C%20Bangladesh-UTC%2B6-1E293B?style=for-the-badge" alt="Dhaka, Bangladesh" />
+  <img src="https://img.shields.io/badge/Dhaka%2C%20Bangladesh-UTC%2B6-1F3A3D?style=for-the-badge" alt="Dhaka, Bangladesh" />
 </p>
 
 ---
@@ -70,5 +70,5 @@
 - **Reach me**: [shohaibsuhadcse@gmail.com](mailto:shohaibsuhadcse@gmail.com) · [linkedin.com/in/shohaibsuhad](https://linkedin.com/in/shohaibsuhad)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=90&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A3D,100:1E293B&height=90&section=footer" alt="Footer" />
 </p>
